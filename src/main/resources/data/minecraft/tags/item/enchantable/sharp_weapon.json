@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "demontotem:executioner_axe",
+      "required": false
+    },
+    {
+      "id": "demontotem:demon_trident",
+      "required": false
+    }
+  ]
+}

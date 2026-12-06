@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.demontotem.trishula"
+  },
+  "supported_items": "#demontotem:enchantable/trishula",
+  "primary_items": "#demontotem:enchantable/trishula",
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 25,
+    "per_level_above_first": 8
+  },
+  "max_cost": {
+    "base": 75,
+    "per_level_above_first": 8
+  },
+  "anvil_cost": 8,
+  "slots": [
+    "mainhand"
+  ]
+}
